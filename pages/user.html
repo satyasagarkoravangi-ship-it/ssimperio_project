@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Royal Profile | SS IMPERIO</title>
+  <link rel="icon" type="image/png" href="../assets/images/logo.png">
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    try {
+      var ssSession = localStorage.getItem('ss_imperio_session');
+      if (!ssSession || ssSession === 'null') {
+        window.location.replace('login.html');
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body data-page="user" data-root=".." data-nav="user">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a> <span>/</span> <span>User Profile</span>
+        </nav>
+        <h1>My Royal Account</h1>
+        <p>Manage your personal details, saved wishlist, shopping bag, and demo order history.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="user-mount"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="../products.js"></script>
+  <script src="../firebase-config.js"></script>
+  <script src="../script.js"></script>
+</body>
+</html>

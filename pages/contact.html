@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | SS IMPERIO</title>
+  <link rel="icon" type="image/png" href="../assets/images/logo.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body data-page="contact" data-root="..">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a> <span>/</span> <span>Contact Us</span>
+        </nav>
+        <h1>Client Concierge</h1>
+        <p>Styling inquiries, sizing guidance, and atelier assistance.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="editorial-two-col" style="align-items: start;">
+          <div class="panel-card">
+            <span class="section-eyebrow">Send An Inquiry</span>
+            <h2 class="font-heading" style="font-size:1.5rem; margin-bottom:1.25rem;">Speak With Our Team</h2>
+            <form id="contact-form" class="form-grid" novalidate>
+              <div class="form-field">
+                <label for="contact-name">Full Name</label>
+                <input type="text" id="contact-name" required placeholder="Your full name">
+              </div>
+              <div class="form-field">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" required placeholder="you@example.com">
+              </div>
+              <div class="form-field">
+                <label for="contact-topic">Subject</label>
+                <select id="contact-topic">
+                  <option value="Styling">Styling &amp; Sizing Advice</option>
+                  <option value="Order">Order &amp; Delivery Inquiry</option>
+                  <option value="Atelier">Royal Collection Appointment</option>
+                  <option value="Press">Press &amp; Collaborations</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" rows="5" required placeholder="How may our concierge assist you?"></textarea>
+              </div>
+              <p class="form-feedback" id="contact-feedback" aria-live="polite"></p>
+              <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            </form>
+          </div>
+
+          <div class="panel-card" style="background-color: var(--color-black); color: var(--color-ivory); border-color: var(--border-gold);">
+            <span class="section-eyebrow">Maison Studios</span>
+            <h2 class="font-heading" style="font-size:1.5rem; margin-bottom:1.5rem; color: var(--color-gold);">Visit or Reach Us</h2>
+            <div style="display:grid; gap:1.35rem; font-size:0.92rem; color: var(--color-champagne);">
+              <div>
+                <strong style="display:block; color: var(--color-ivory); font-family:var(--font-heading); letter-spacing:0.1em;">New Delhi Flagship</strong>
+                14 Heritage Arcade, Mehrauli Design District, New Delhi 110030
+              </div>
+              <div>
+                <strong style="display:block; color: var(--color-ivory); font-family:var(--font-heading); letter-spacing:0.1em;">Mumbai Atelier</strong>
+                Suite 208, Kala Ghoda Heritage Precinct, Fort, Mumbai 400001
+              </div>
+              <div>
+                <strong style="display:block; color: var(--color-ivory); font-family:var(--font-heading); letter-spacing:0.1em;">Shipping Information</strong>
+                Complimentary shipping across India on orders ₹999+ (₹99 standard below ₹999). Express atelier dispatch within 24–48 hours; delivery in 3–5 business days.
+              </div>
+              <div>
+                <strong style="display:block; color: var(--color-ivory); font-family:var(--font-heading); letter-spacing:0.1em;">Direct Concierge</strong>
+                Email: concierge@ssimperio.in<br>
+                Hours: Monday – Saturday, 10:00 AM – 8:00 PM IST
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-champagne">
+      <div class="container" style="max-width: 900px;">
+        <div class="section-header">
+          <span class="section-eyebrow">Client Assistance</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <div class="gold-rule"></div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-trigger">How do I track my SS IMPERIO order? <span>+</span></button>
+            <div class="faq-panel">Visit our <a href="tracking.html" style="color:var(--color-maroon); text-decoration:underline;">Order Tracking</a> page and enter your order reference (e.g. <code>SSI-DEMO-842190</code>) to view live delivery milestones.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger">What is your return &amp; exchange policy? <span>+</span></button>
+            <div class="faq-panel">We offer a 14-day return and complimentary size exchange window on unworn garments with original tags. See our <a href="return-policy.html" style="color:var(--color-maroon); text-decoration:underline;">Return &amp; Refund Policy</a>.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger">How does IMPERIO Rewards work? <span>+</span></button>
+            <div class="faq-panel">Every order earns 10 loyalty points per ₹100 spent, unlocking Royal Silver, Metallic Gold, and Imperial Crown tiers inside your <a href="profile.html" style="color:var(--color-maroon); text-decoration:underline;">Customer Profile</a>.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger">Are payments real in this demo version? <span>+</span></button>
+            <div class="faq-panel">No. Checkout uses frontend payment integration placeholders for UPI, Cards, Net Banking, and COD and records demo orders locally in <code>localStorage</code> until Firebase &amp; payment gateways are connected.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="../products.js"></script>
+  <script src="../firebase-config.js"></script>
+  <script src="../script.js"></script>
+</body>
+</html>

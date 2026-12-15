@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SS IMPERIO — THE ART OF ROYAL FASHION. International luxury clothing, sarees, accessories, watches, shoes &amp; lifestyle.">
+  <title>SS IMPERIO | The Art of Royal Fashion</title>
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home" data-root="." data-nav="home">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <!-- 5. Large Luxury Fashion Hero Banner -->
+    <section class="hero" aria-label="Featured Luxury Campaign">
+      <div class="hero-media">
+        <img src="assets/images/hero.jpg" alt="SS IMPERIO — Discover The Art of Royal Fashion">
+        <div class="hero-scrim"></div>
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-eyebrow hero-tagline-animated">SS IMPERIO &bull; THE ART OF ROYAL FASHION</span>
+          <h1 class="hero-title">DISCOVER THE ART OF ROYAL FASHION</h1>
+          <p class="hero-subtitle">Experience timeless elegance, premium quality and exceptional style.</p>
+          <p class="hero-copy">
+            Curated international menswear, luminous womenswear, Banarasi sarees, luxury watches, leather goods, and modern royal lifestyle pieces.
+          </p>
+          <div class="hero-actions">
+            <a href="pages/men.html" class="btn btn-gold">SHOP MEN</a>
+            <a href="pages/women.html" class="btn btn-outline-light">SHOP WOMEN</a>
+            <a href="pages/collections.html" class="btn btn-maroon">EXPLORE COLLECTION</a>
+          </div>
+          <div class="hero-highlights">
+            <div>
+              <div class="hero-stat-num">71 Designs</div>
+              <div class="hero-stat-label">Apparel &amp; Accessories</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">IMPERIO Rewards</div>
+              <div class="hero-stat-label">Loyalty Points &amp; Tiers</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">Free Delivery</div>
+              <div class="hero-stat-label">Orders Above ₹999</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Shop by Category -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Curated Houses</span>
+          <h2 class="section-title">Shop by Category</h2>
+          <p class="section-subtitle">Explore Menswear, Womenswear, Luxury Accessories, and Royal Lifestyle.</p>
+          <div class="gold-rule"></div>
+        </div>
+
+        <div class="collections-grid">
+          <a href="pages/men.html" class="collection-card">
+            <img src="assets/images/men/bandhgala-maroon.jpg" alt="Men's Collection">
+            <div class="collection-card-overlay">
+              <span class="collection-card-tag">Oversized Tees, Blazers &amp; Shirts</span>
+              <h3 class="collection-card-title">Men's Collection</h3>
+              <span class="collection-card-cta">Shop Men &rarr;</span>
+            </div>
+          </a>
+
+          <a href="pages/women.html" class="collection-card">
+            <img src="assets/images/sarees/saree-royal-maroon.jpg" alt="Women's Collection &amp; Sarees">
+            <div class="collection-card-overlay">
+              <span class="collection-card-tag">Western Dresses, Kurtis &amp; Sarees</span>
+              <h3 class="collection-card-title">Women's Collection</h3>
+              <span class="collection-card-cta">Shop Women &rarr;</span>
+            </div>
+          </a>
+
+          <a href="pages/accessories.html" class="collection-card">
+            <img src="assets/images/watches/watch-sovereign-gold.jpg" alt="Luxury Accessories">
+            <div class="collection-card-overlay">
+              <span class="collection-card-tag">Watches, Bags, Shoes &amp; Belts</span>
+              <h3 class="collection-card-title">Luxury Accessories</h3>
+              <span class="collection-card-cta">Shop Accessories &rarr;</span>
+            </div>
+          </a>
+
+          <a href="pages/collections.html" class="collection-card">
+            <img src="assets/images/products/royal-imperial.jpg" alt="Exclusive Premium Collections">
+            <div class="collection-card-overlay">
+              <span class="collection-card-tag">Limited Atelier Edits</span>
+              <h3 class="collection-card-title">Premium Collections</h3>
+              <span class="collection-card-cta">Explore Collection &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Trending This Week -->
+    <section class="section section-champagne">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Most Coveted Now</span>
+          <h2 class="section-title">Trending This Week</h2>
+          <p class="section-subtitle">Popular luxury pieces embraced by modern tastemakers.</p>
+          <div class="gold-rule"></div>
+        </div>
+        <div class="products-grid" id="home-trending-grid"></div>
+        <div style="text-align:center; margin-top: 2.25rem;">
+          <a href="pages/trending.html" class="btn btn-outline">View All Trending</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. New Arrivals -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Fresh From The Atelier</span>
+          <h2 class="section-title">New Arrivals</h2>
+          <p class="section-subtitle">Newly unveiled Royal Sarees, Suits, Watches, Handbags, and tailored separates.</p>
+          <div class="gold-rule"></div>
+        </div>
+        <div class="products-grid" id="home-new-grid"></div>
+        <div style="text-align:center; margin-top: 2.25rem;">
+          <a href="pages/new-arrivals.html" class="btn btn-primary">Explore New Arrivals</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Special Offers (Admin-Synced Promotional Banners) -->
+    <section class="section section-champagne">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Seasonal Privileges</span>
+          <h2 class="section-title">Special Offers</h2>
+          <div class="gold-rule"></div>
+        </div>
+        <div class="promo-banners-grid" id="home-promo-banners"></div>
+      </div>
+    </section>
+
+    <!-- 9. Best Sellers -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Patron Favorites</span>
+          <h2 class="section-title">Best Sellers</h2>
+          <p class="section-subtitle">Signature staples celebrated for fabric, fit, and timeless appeal.</p>
+          <div class="gold-rule"></div>
+        </div>
+        <div class="products-grid" id="home-bestsellers-grid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Atelier Vision — Scroll Morph Lookbook -->
+    <section class="section scroll-morph-section" id="atelier-vision" aria-label="SS IMPERIO Scroll Morph Atelier Lookbook">
+      <div class="container">
+        <div class="smh-shell" id="imperio-scroll-morph">
+          <div class="smh-intro-copy" id="smh-intro-copy">
+            <span class="section-eyebrow">Interactive 3D Atelier Orbit</span>
+            <h2 class="smh-intro-title">The Art of Royal Motion.</h2>
+            <p class="smh-intro-hint">SCROLL OR SCRUB TO EXPLORE</p>
+          </div>
+
+          <div class="smh-arc-copy" id="smh-arc-copy">
+            <span class="section-eyebrow">SS IMPERIO &bull; Atelier Archive</span>
+            <h2 class="smh-arc-title">Explore Our Vision</h2>
+            <p class="smh-arc-sub">Hover any look to flip &bull; Scrub the arc to browse 20 signature SS IMPERIO silhouettes.</p>
+          </div>
+
+          <div class="smh-stage" id="smh-stage"></div>
+
+          <div class="smh-controls">
+            <button type="button" class="mini-filter-pill" id="smh-btn-circle">Circle Orbit</button>
+            <input type="range" id="smh-scrubber" class="pdp-360-slider" min="0" max="3000" step="20" value="0" aria-label="Scroll morph progress">
+            <button type="button" class="mini-filter-pill" id="smh-btn-arc">Royal Arc</button>
+            <button type="button" class="mini-filter-pill" id="smh-btn-replay">Replay</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Exclusive Premium Collections -->
+    <section class="section section-dark">
+      <div class="container">
+        <div class="royal-split">
+          <div class="royal-frame">
+            <img src="assets/images/women/lehenga-maroon.jpg" alt="Exclusive Premium Collections">
+          </div>
+          <div class="royal-copy">
+            <span class="section-eyebrow">Exclusive Premium Collections</span>
+            <h2>The Sovereign Privé Edit</h2>
+            <p>
+              From velvet dinner suits and zari-woven sarees to brushed-gold chronographs and structured burgundy handbags—crafted for unforgettable entrances.
+            </p>
+            <div class="royal-pillars">
+              <div class="royal-pillar">
+                <h4>Bespoke Materials</h4>
+                <span>Banarasi silk, Supima cotton &amp; plush velvet</span>
+              </div>
+              <div class="royal-pillar">
+                <h4>IMPERIO Rewards</h4>
+                <span>Earn loyalty points on every order</span>
+              </div>
+            </div>
+            <a href="pages/collections.html" class="btn btn-gold">Explore Premium Collections</a>
+          </div>
+        </div>
+
+        <div class="products-grid" id="home-royal-grid" style="margin-top: 3.5rem;"></div>
+      </div>
+    </section>
+
+    <!-- 9. Trending Collections -->
+    <section class="section section-champagne" id="trending-collections-strip">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Signature Curations</span>
+          <h2 class="section-title">Trending Collections</h2>
+          <p class="section-subtitle">Browse seasonal drops, festive edits, limited editions, and curated value picks.</p>
+          <div class="gold-rule"></div>
+        </div>
+        <div class="collections-strip">
+          <a href="pages/collections.html?collection=new-arrivals" class="collection-pill-link">New Arrivals</a>
+          <a href="pages/collections.html?collection=best-sellers" class="collection-pill-link">Best Sellers</a>
+          <a href="pages/collections.html?collection=trending" class="collection-pill-link">Trending Now</a>
+          <a href="pages/collections.html?collection=most-popular" class="collection-pill-link">Most Popular</a>
+          <a href="pages/collections.html?collection=premium" class="collection-pill-link">Premium Collection</a>
+          <a href="pages/collections.html?collection=festive" class="collection-pill-link">Festive Collection</a>
+          <a href="pages/collections.html?collection=summer" class="collection-pill-link">Summer Collection</a>
+          <a href="pages/collections.html?collection=winter" class="collection-pill-link">Winter Collection</a>
+          <a href="pages/collections.html?collection=limited-edition" class="collection-pill-link">Limited Edition</a>
+          <a href="pages/collections.html?collection=under-499" class="collection-pill-link">Under ₹499</a>
+          <a href="pages/collections.html?collection=under-999" class="collection-pill-link">Under ₹999</a>
+        </div>
+
+        <div class="section-header" style="margin-top: 2rem;">
+          <span class="section-eyebrow">Seasonal Lookbook</span>
+          <h2 class="section-title">Seasonal Fashion Collection</h2>
+          <p class="section-subtitle">Effortless linen silhouettes for Summer, plush tailored layers for Winter, and handloom weaves for Festive evenings.</p>
+          <div class="gold-rule"></div>
+        </div>
+
+        <div class="seasonal-grid">
+          <a href="pages/collections.html?collection=summer" class="seasonal-card">
+            <img src="assets/images/men/shirt-ivory.jpg" alt="SS IMPERIO Summer Collection">
+            <div class="seasonal-card-scrim"></div>
+            <div class="seasonal-card-content">
+              <span class="collection-card-tag">Breezy Linen &amp; Cotton</span>
+              <h3 class="collection-card-title">Summer Collection</h3>
+              <span class="collection-card-cta">Explore Summer &rarr;</span>
+            </div>
+          </a>
+
+          <a href="pages/collections.html?collection=winter" class="seasonal-card">
+            <img src="assets/images/men/hoodie-noir.jpg" alt="SS IMPERIO Winter Collection">
+            <div class="seasonal-card-scrim"></div>
+            <div class="seasonal-card-content">
+              <span class="collection-card-tag">380 GSM Fleece &amp; Blazers</span>
+              <h3 class="collection-card-title">Winter Collection</h3>
+              <span class="collection-card-cta">Explore Winter &rarr;</span>
+            </div>
+          </a>
+
+          <a href="pages/collections.html?collection=festive" class="seasonal-card">
+            <img src="assets/images/women/ethnic-anarkali.jpg" alt="SS IMPERIO Festive Collection">
+            <div class="seasonal-card-scrim"></div>
+            <div class="seasonal-card-content">
+              <span class="collection-card-tag">Silk, Zari &amp; Royal Ethnic</span>
+              <h3 class="collection-card-title">Festive Collection</h3>
+              <span class="collection-card-cta">Explore Festive &rarr;</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="products-grid" id="home-seasonal-grid"></div>
+      </div>
+    </section>
+
+    <!-- 11. Complete The Look -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Curated Ensemble</span>
+          <h2 class="section-title">Complete The Look</h2>
+          <p class="section-subtitle">Pair tailored evening outerwear with matching watches, velvet loafers, and eyewear.</p>
+          <div class="gold-rule"></div>
+        </div>
+        <div class="products-grid" id="home-complete-look-grid"></div>
+      </div>
+    </section>
+
+    <!-- AI Style Assistant (Demo) -->
+    <section class="section section-champagne" id="ai-stylist">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Personal Wardrobe Concierge</span>
+          <h2 class="section-title">SS Imperio AI Style Assistant</h2>
+          <p class="section-subtitle">Select your occasion, preference, and budget for instant outfit combinations.</p>
+          <div class="gold-rule"></div>
+        </div>
+        <div id="home-ai-stylist-mount"></div>
+      </div>
+    </section>
+
+    <!-- Complete Interactive Category & Filter Explorer -->
+    <section class="section" id="collection-explorer">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Full Catalogue Index</span>
+          <h2 class="section-title">Filter, Compare &amp; Explore</h2>
+          <p class="section-subtitle">Filter by category, brand, price, size, colour, or compare up to 3 pieces side-by-side.</p>
+          <div class="gold-rule"></div>
+        </div>
+        <div id="home-collection-explorer"></div>
+      </div>
+    </section>
+
+    <!-- Personalized Recommendations & Recently Viewed -->
+    <section class="section section-champagne">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Tailored For You</span>
+          <h2 class="section-title">Personalized Recommendations</h2>
+          <div class="gold-rule"></div>
+        </div>
+        <div class="products-grid" id="home-personalized-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="home-recent-section" style="display:none;">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Your History</span>
+          <h2 class="section-title">Recently Viewed</h2>
+          <div class="gold-rule"></div>
+        </div>
+        <div class="products-grid" id="home-recent-grid"></div>
+      </div>
+    </section>
+
+    <!-- Royal Gift Cards -->
+    <section class="section section-champagne" id="gift-cards">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Share Royal Elegance</span>
+          <h2 class="section-title">SS Imperio Gift Cards</h2>
+          <div class="gold-rule"></div>
+        </div>
+        <div id="home-gift-card-mount"></div>
+      </div>
+    </section>
+
+    <!-- 13. Customer Reviews -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Patron Testimonials</span>
+          <h2 class="section-title">Customer Reviews</h2>
+          <div class="gold-rule"></div>
+        </div>
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-text">&ldquo;The Maharaja Velvet Blazer and Sovereign Chronograph made a commanding combination for our reception. Truly world-class quality.&rdquo;</p>
+            </div>
+            <div class="testimonial-author">
+              <strong>Raghavendra Chauhan</strong>
+              <span>New Delhi &bull; Verified Patron</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-text">&ldquo;Ordered the Rani Banarasi Silk Saree and Empress Burgundy Handbag. Packaging, weave, and fit exceeded expectations.&rdquo;</p>
+            </div>
+            <div class="testimonial-author">
+              <strong>Meera Deshmukh</strong>
+              <span>Mumbai &bull; Verified Patron</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-text">&ldquo;Smooth filtering, instant outfit suggestions, and genuine craftsmanship across shirts, trousers, and leather belts.&rdquo;</p>
+            </div>
+            <div class="testimonial-author">
+              <strong>Kabir Malhotra</strong>
+              <span>Bengaluru &bull; Verified Patron</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. Newsletter Subscription -->
+    <section class="section section-dark">
+      <div class="container">
+        <div class="newsletter-box">
+          <span class="section-eyebrow">Private Invitations</span>
+          <h2 class="section-title">Join The Royal Inner Circle</h2>
+          <p class="section-subtitle">Receive early access to Royal capsules, private privileges, and code ROYAL10.</p>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input type="email" id="newsletter-email" required placeholder="Enter your email address">
+            <button type="submit" class="btn btn-gold">Subscribe</button>
+          </form>
+          <p class="form-feedback" id="newsletter-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 15. Premium Footer -->
+  <div id="site-footer-mount"></div>
+  <script src="products.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

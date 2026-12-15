@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist | SS IMPERIO</title>
+  <link rel="icon" type="image/png" href="../assets/images/logo.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body data-page="wishlist" data-root="..">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a> <span>/</span> <span>Wishlist</span>
+        </nav>
+        <h1>Your Royal Wishlist</h1>
+        <p>Pieces curated and saved locally in your personal wardrobe.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="results-meta">
+          <span>Saved silhouettes persist automatically via LocalStorage.</span>
+          <button type="button" class="btn btn-outline btn-sm" id="clear-wishlist-btn">Clear Wishlist</button>
+        </div>
+        <div class="products-grid" id="wishlist-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="../products.js"></script>
+  <script src="../firebase-config.js"></script>
+  <script src="../script.js"></script>
+</body>
+</html>

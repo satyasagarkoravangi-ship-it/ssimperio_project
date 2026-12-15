@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | SS IMPERIO</title>
+  <link rel="icon" type="image/png" href="../assets/images/logo.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body data-page="product" data-root="..">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero" style="padding: 2rem 0;">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb" style="margin-bottom:0;">
+          <a href="../index.html">Home</a> <span>/</span>
+          <a href="collection.html">Collection</a> <span>/</span>
+          <span id="pdp-breadcrumb-name">Product Details</span>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="pdp-mount"></div>
+      </div>
+    </section>
+
+    <section class="section section-champagne">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Patron Feedback</span>
+          <h2 class="section-title">Customer Reviews</h2>
+          <div class="gold-rule"></div>
+        </div>
+        <div id="pdp-reviews-mount"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Pair With Accessories</span>
+          <h2 class="section-title">Complete The Look</h2>
+          <div class="gold-rule"></div>
+        </div>
+        <div class="products-grid" id="pdp-complete-look-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-champagne">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Complete The Silhouette</span>
+          <h2 class="section-title">Related Products</h2>
+          <div class="gold-rule"></div>
+        </div>
+        <div class="products-grid" id="pdp-related-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="pdp-recent-section" style="display:none;">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Your Browsing History</span>
+          <h2 class="section-title">Recently Viewed</h2>
+          <div class="gold-rule"></div>
+        </div>
+        <div class="products-grid" id="pdp-recent-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="../products.js"></script>
+  <script src="../firebase-config.js"></script>
+  <script src="../script.js"></script>
+</body>
+</html>
